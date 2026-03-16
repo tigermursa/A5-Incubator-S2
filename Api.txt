@@ -1,0 +1,11 @@
+1)https://simple-server-sepia.vercel.app/api/v1/get-all
+2)https://simple-server-sepia.vercel.app/api/v1/get-single/{id}
+
+tailwind css :
+<script src="https://cdn.tailwindcss.com"></script>
+@import "tailwindcss";
+
+search :https://web.programming-hero.com/web-13/video/web-13-33-10-recap-all-functionality-and-implement-search
+29-10 Recap All Functionality and Implement Search
+
+attendance : https://docs.google.com/forms/d/e/1FAIpQLSdLxM8vVg7VWlj3Hy2zwNvE6PynOuGZuAAw-endbLT1gLD2cg/viewform
